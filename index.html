@@ -349,6 +349,42 @@ footer{letter-spacing:.08em}
  font-style:normal;
  letter-spacing:.16em;
 }
+.music-player{
+ width:min(620px,100%);
+ margin-top:1.2rem;
+ padding:1.5rem;
+ display:grid;
+ grid-template-columns:auto 1fr;
+ gap:1.2rem;
+ align-items:center;
+ border:1px solid rgba(226,197,255,.38);
+ border-radius:28px;
+ background:linear-gradient(135deg,rgba(112,43,209,.28),rgba(31,16,49,.82));
+ box-shadow:0 24px 70px rgba(74,30,120,.18);
+}
+.music-play{
+ width:72px;
+ height:72px;
+ border:0;
+ border-radius:50%;
+ background:linear-gradient(135deg,#702bd1,#c795f4);
+ color:#fff;
+ font-size:1.6rem;
+ cursor:pointer;
+ box-shadow:0 0 32px rgba(181,108,255,.38);
+}
+.music-play.playing{animation:musicPulse 1.2s ease-in-out infinite alternate}
+.music-info strong{display:block;font-family:'Orbitron',sans-serif;letter-spacing:.08em;color:#f1ddff}
+.music-info span{display:block;margin:.25rem 0 .8rem;color:#cbb9dc}
+.music-bars{height:24px;display:flex;align-items:flex-end;gap:4px}
+.music-bars i{width:5px;height:5px;border-radius:3px;background:#c795f4}
+.music-player.playing .music-bars i{animation:musicBar .7s ease-in-out infinite alternate}
+.music-player.playing .music-bars i:nth-child(2){animation-delay:.12s}
+.music-player.playing .music-bars i:nth-child(3){animation-delay:.24s}
+.music-player.playing .music-bars i:nth-child(4){animation-delay:.36s}
+.music-player.playing .music-bars i:nth-child(5){animation-delay:.18s}
+@keyframes musicPulse{to{transform:scale(1.07);box-shadow:0 0 48px rgba(181,108,255,.58)}}
+@keyframes musicBar{to{height:24px}}
 
 </style>
 </head>
@@ -404,6 +440,7 @@ footer{letter-spacing:.08em}
 <div class="sk">Creativity<div><i class="fill" style="--w:90%"></i></div></div>
 <div class="sk">Karate 🥋<div><i class="fill" style="--w:80%"></i></div></div>
 <div class="sk">Good vibes<div><i class="fill" style="--w:100%"></i></div></div></section>
+<section class="rv sm" id="music-player"><h2>Listen</h2><div class="music-player" id="music-card"><button class="music-play" id="card-music" type="button" aria-label="Play original synth music" aria-pressed="false">▶</button><div class="music-info"><strong>YUKTHIKA MOOD</strong><span>Original browser-made synth</span><div class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></section>
 <section class="rv sm" id="story"><h2>My story</h2><div class="tl">
 <div class="ev"><b>The beginning</b><p>Born and raised in Sri Lanka.</p></div>
 <div class="ev"><b>Karate 🥋</b><p>Became a karate player.</p></div>
@@ -517,7 +554,7 @@ document.getElementById('pf').addEventListener('change',function(e){
 })();
 // Chill synth music (made live in the browser)
 (function(){
-  var btn=document.getElementById('music'),ac,tm,st=0,on=false;
+  var btn=document.getElementById('music'),card=document.getElementById('music-card'),cardBtn=document.getElementById('card-music'),ac,tm,st=0,on=false;
   var ch=[[220,261.63,329.63],[174.61,220,261.63],[130.81,164.81,196],[196,246.94,293.66]];
   function note(f,d,v,ty){var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type=ty;o.frequency.value=f;
     g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.08);g.gain.exponentialRampToValueAtTime(.0001,t+d);
@@ -531,7 +568,10 @@ document.getElementById('pf').addEventListener('change',function(e){
       else{clearInterval(tm);on=false}
     }catch(err){return}
     btn.classList.toggle('playing',on);btn.setAttribute('aria-pressed',on);btn.setAttribute('aria-label',on?'Pause music':'Play music');
+    if(card){card.classList.toggle('playing',on)}
+    if(cardBtn){cardBtn.classList.toggle('playing',on);cardBtn.setAttribute('aria-pressed',on);cardBtn.setAttribute('aria-label',on?'Pause original synth music':'Play original synth music');cardBtn.textContent=on?'Ⅱ':'▶'}
   });
+  if(cardBtn)cardBtn.addEventListener('click',function(){btn.click()});
 })();
 // Confetti, cursor trail and secret
 (function(){
