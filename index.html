@@ -207,6 +207,25 @@ footer{letter-spacing:.08em}
  .brand-tagline{font-size:.65rem;letter-spacing:.2em}
 }
 
+
+/* Premium gallery + polished motion */
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+.g{min-height:180px;border:1px solid rgba(190,130,255,.3);box-shadow:0 14px 38px rgba(0,0,0,.22);background-image:radial-gradient(circle at 25% 20%,rgba(226,197,255,.3),transparent 40%),linear-gradient(135deg,#241039,#090510)}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(5,2,12,.72));opacity:.8;pointer-events:none}
+.g .gallery-hint{position:relative;z-index:1;padding:.7rem 1rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(15,7,25,.38);backdrop-filter:blur(8px);letter-spacing:.08em}
+.g.has-photo{background-size:cover;background-position:center}
+.g.has-photo .gallery-hint{opacity:0;transition:opacity .25s}
+.g.has-photo:hover .gallery-hint,.g.has-photo:focus-within .gallery-hint{opacity:1}
+.g:focus-visible{outline:3px solid #e2c5ff;outline-offset:4px}
+.gallery-note{color:var(--mute);max-width:38em}
+.gallery-viewer{position:fixed;inset:0;z-index:40;display:none;place-items:center;padding:5vh 5vw;background:rgba(4,2,10,.92);backdrop-filter:blur(16px)}
+.gallery-viewer.open{display:grid;animation:viewerIn .25s ease}
+.gallery-viewer img{max-width:min(92vw,1000px);max-height:82vh;object-fit:contain;border-radius:20px;box-shadow:0 20px 80px #000}
+.gallery-close{position:absolute;top:18px;right:18px;width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font-size:1.5rem;cursor:pointer}
+@keyframes viewerIn{from{opacity:0}to{opacity:1}}
+@media(min-width:700px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.g{min-height:220px}.g:nth-child(even){transform:translateY(18px)}.g:nth-child(even):hover{transform:translateY(8px) scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.gallery-viewer.open{animation:none}}
+
 </style>
 </head>
 <body>
@@ -267,8 +286,8 @@ footer{letter-spacing:.08em}
 <div class="ev"><b>Today</b><p>Building my own website. You’re looking at it!</p></div></div></section>
 <section class="rv sm" id="special"><h2>For G 💜</h2><p style="max-width:32em;padding:1.8rem;border:1px solid var(--line);border-radius:24px;background:var(--card);backdrop-filter:blur(10px);font-size:1.25rem;margin:1rem 0 0">Some people make everything feel brighter without even trying. Every time I think of you, I smile. I don’t say it out loud, but you’re special to me. 💜</p></section>
 <section class="rv sm" id="tt"><h2>On TikTok</h2><a class="show" href="https://www.tiktok.com/@ffdymox" target="_blank" rel="noopener"><div class="play">▶</div><div><strong>@ffdymox</strong><span>Watch my latest videos</span></div></a></section>
-<section class="rv sm" id="gallery"><h2>Gallery</h2><p style="color:var(--mute);margin:0">Tap a tile to add a photo.</p><div class="gal">
-<label class="g">+ Photo<span class="sr-only"> - Gallery photo 1</span><input type="file" accept="image/*" aria-label="Add gallery photo 1"></label><label class="g">+ Photo<span class="sr-only"> - Gallery photo 2</span><input type="file" accept="image/*" aria-label="Add gallery photo 2"></label><label class="g">+ Photo<span class="sr-only"> - Gallery photo 3</span><input type="file" accept="image/*" aria-label="Add gallery photo 3"></label><label class="g">+ Photo<span class="sr-only"> - Gallery photo 4</span><input type="file" accept="image/*" aria-label="Add gallery photo 4"></label></div></section>
+<section class="rv sm" id="gallery"><h2>Gallery</h2><p class="gallery-note">A little collection of favourite moments. Choose a tile to add your own photo; tap an added photo to view it.</p><div class="gal">
+<label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 1"></label><label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 2"></label><label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 3"></label><label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 4"></label></div></section>
 <section class="rv sm" id="friends"><h2>Things I love</h2><div class="tm"><div class="tmt" id="tmt">
 <div class="tmc">Karate 🥋 Discipline, focus and respect in every move.<small>Thing I love 1</small></div>
 <div class="tmc">Music 🎵 “Sada Mithuri” is my favorite song.<small>Thing I love 2</small></div>
@@ -415,6 +434,45 @@ document.querySelectorAll('.g input').forEach(function(i,index){
     reader.readAsDataURL(f);
   });
 });
+// Premium gallery: local previews and fullscreen lightbox
+(function(){
+  var viewer=document.createElement('div');
+  viewer.className='gallery-viewer';viewer.setAttribute('role','dialog');viewer.setAttribute('aria-modal','true');viewer.setAttribute('aria-label','Photo viewer');
+  viewer.innerHTML='<button class="gallery-close" type="button" aria-label="Close photo">×</button><img alt="Selected gallery photo">';
+  document.body.appendChild(viewer);
+  var big=viewer.querySelector('img'),close=viewer.querySelector('button'),lastFocus=null;
+  function shut(){viewer.classList.remove('open');big.removeAttribute('src');if(lastFocus)lastFocus.focus()}
+  close.addEventListener('click',shut);
+  viewer.addEventListener('click',function(e){if(e.target===viewer)shut()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&viewer.classList.contains('open'))shut()});
+  document.querySelectorAll('.gal .g').forEach(function(tile,index){
+    var input=tile.querySelector('input'),key='y-gallery-'+index;
+    function restore(){
+      try{var saved=localStorage.getItem(key);if(saved){tile.style.backgroundImage='url('+saved+')';tile.classList.add('has-photo');tile.querySelector('.gallery-hint').textContent='VIEW PHOTO'}}
+      catch(err){}
+    }
+    restore();
+    tile.addEventListener('click',function(e){
+      if(tile.classList.contains('has-photo')&&e.target!==input){
+        e.preventDefault();
+        var src='';try{src=localStorage.getItem(key)||''}catch(err){}
+        if(src){lastFocus=tile;big.src=src;viewer.classList.add('open');close.focus()}
+      }
+    });
+    input.addEventListener('change',function(e){
+      var f=e.target.files&&e.target.files[0];if(!f)return;
+      if(!f.type.match('^image/')){alert('Please choose an image file.');input.value='';return}
+      if(f.size>5*1024*1024){alert('Please choose an image smaller than 5 MB.');input.value='';return}
+      var reader=new FileReader();
+      reader.onload=function(){
+        tile.style.backgroundImage='url('+reader.result+')';tile.classList.add('has-photo');
+        tile.querySelector('.gallery-hint').textContent='VIEW PHOTO';
+        try{localStorage.setItem(key,reader.result)}catch(err){alert('This photo could not be saved because browser storage is full.')}
+      };
+      reader.readAsDataURL(f);
+    });
+  });
+})();
 // QR code
  (function(){
   var box=document.getElementById('qr');
