@@ -274,7 +274,7 @@ footer{letter-spacing:.08em}
       <strong>Instagram</strong><span>See my photos</span></a>
   </div>
 </section>
-<section class="rv sm" id="stats"><h2>Quick stats</h2><div class="stats"><div class="st"><b class="num" data-to="3">0</b><span>Social platforms</span></div><div class="st"><b class="num" data-to="100">0</b><span>% good vibes</span></div><div class="st"><b class="num" data-to="24">0</b><span>/7 online energy</span></div></div></section>
+<section class="rv sm" id="stats"><h2>Quick stats</h2><div class="stats"><div class="st"><b class="num" data-to="3">0</b><span>Social platforms</span></div><div class="st"><b class="num" data-to="100">0</b><span>% good vibes</span></div><div class="st"><b class="num" data-to="24">0</b><span>/7 online energy</span></div><div class="st"><b>🥋 1st</b><span>All-Island Karate</span></div><div class="st"><b id="visitor-count">1</b><span>Visits on this device</span></div></div></section>
 <section class="rv sm" id="skills"><h2>What I’m about</h2>
 <div class="sk">Creativity<div><i class="fill" style="--w:90%"></i></div></div>
 <div class="sk">Karate 🥋<div><i class="fill" style="--w:80%"></i></div></div>
@@ -336,6 +336,18 @@ if('IntersectionObserver' in window){
   document.querySelectorAll('.rv').forEach(function(n){n.classList.add('in')});
 }
 document.getElementById('yr').textContent=new Date().getFullYear();
+// Visitor counter (saved per browser)
+(function(){
+  var el=document.getElementById('visitor-count');
+  if(!el)return;
+  var key='y-visitor-count';
+  var count=1;
+  try{
+    count=Math.max(1,(parseInt(localStorage.getItem(key),10)||0)+1);
+    localStorage.setItem(key,count);
+  }catch(err){}
+  el.textContent=count;
+})();
 // Cursor ring
 var cur=document.getElementById('cur'),mx=innerWidth/2,my=innerHeight/2;
 addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'});
