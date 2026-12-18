@@ -4,6 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yukthika Matheesha Dilshan Gamage</title>
+<meta name="description" content="Meet Yukthika, a karate player from Sri Lanka who loves music and creativity. Explore the website, social links, gallery and free browser tools.">
+<link rel="canonical" href="https://yukthika0904.github.io/yukthika-website/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yukthika Matheesha Dilshan Gamage">
+<meta property="og:description" content="A personal corner for karate, music, creativity and free browser tools.">
+<meta property="og:url" content="https://yukthika0904.github.io/yukthika-website/">
+<meta property="og:image" content="https://yukthika0904.github.io/yukthika-website/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yukthika's personal website with neon purple and pink accents">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yukthika Matheesha Dilshan Gamage">
+<meta name="twitter:description" content="A personal corner for karate, music, creativity and free browser tools.">
+<meta name="twitter:image" content="https://yukthika0904.github.io/yukthika-website/preview.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0820'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='42'%3E💜%3C/text%3E%3C/svg%3E">
 <meta name="claude:search" content="A personal website for Yukthika Matheesha Dilshan Gamage with an animated glowing hero, floating particles that follow the cursor, and a social hub with tilting TikTok, WhatsApp and Instagram cards. Looks like a neon aurora link-in-bio page.">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;600&family=Orbitron:wght@500;600;700;800;900&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -24,6 +40,11 @@ canvas#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events
 .b3{width:26vmax;height:26vmax;background:var(--c);top:40%;left:55%;animation-duration:29s}
 @keyframes drift{to{transform:translate(9vmax,7vmax) scale(1.2) rotate(40deg)}}
 main{position:relative;z-index:1}
+.site-nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 64px);z-index:15;display:flex;gap:.35rem;width:min(960px,calc(100% - 1rem));margin:.5rem auto;padding:.4rem;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;border:1px solid var(--line);border-radius:999px;background:var(--card);backdrop-filter:blur(16px)}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{flex:none;min-height:44px;display:grid;place-items:center;padding:.5rem .65rem;border-radius:999px;color:var(--ink);font-size:.95rem;font-weight:600;text-decoration:none}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--b);color:#fff;outline:2px solid var(--c);outline-offset:2px}
+.site-nav a:focus-visible{scroll-margin-inline:1rem}
 section{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:6rem 1.5rem;max-width:1000px;margin:0 auto}
 h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2.6rem,9vw,6.5rem);line-height:.98;margin:0 0 1.5rem;letter-spacing:-.02em}
 h1 .w{display:inline-block;white-space:nowrap;margin-right:.25em}
@@ -38,6 +59,9 @@ h1 .l{display:inline-block;opacity:0;transform:translateY(80%) rotateX(-90deg) s
 .cta{margin-top:2.5rem;display:inline-flex;align-self:flex-start;padding:1rem 2rem;border-radius:999px;color:#fff;font-weight:600;text-decoration:none;background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:300% 100%;animation:flow 6s linear infinite;box-shadow:0 10px 40px -10px var(--a);transition:transform .25s}
 .cta:hover{transform:scale(1.07) rotate(-2deg)}
 .cta:focus-visible,.card:focus-visible{outline:3px solid var(--c);outline-offset:4px}
+.tools-jump{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:44px;margin-top:.7rem;padding:.6rem 1.1rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-weight:600;text-decoration:none}
+.tools-jump:hover{background:var(--b);color:#fff}
+.tools-jump:focus-visible{outline:3px solid var(--c);outline-offset:3px}
 @keyframes flow{to{background-position:300% 0}}
 h2{font-family:'Syne',sans-serif;font-size:clamp(2rem,6vw,3.6rem);margin:0 0 1rem}
 .about p{font-size:1.25rem;max-width:34em;color:var(--mute)}
@@ -385,6 +409,78 @@ footer{letter-spacing:.08em}
 .music-player.playing .music-bars i:nth-child(5){animation-delay:.18s}
 @keyframes musicPulse{to{transform:scale(1.07);box-shadow:0 0 48px rgba(181,108,255,.58)}}
 @keyframes musicBar{to{height:24px}}
+.tool-lead{max-width:48em;color:var(--mute)}
+.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
+.tool-card{min-width:0;padding:1.25rem;border:1px solid var(--line);border-radius:24px;background:var(--card);backdrop-filter:blur(12px)}
+.tool-card h3{margin:0 0 .45rem;font-family:'Syne',sans-serif;font-size:1.25rem}
+.tool-card>p{margin:.25rem 0 .8rem;color:var(--mute);font-size:.95rem}
+.tool-card label{display:grid;gap:.3rem;margin:.7rem 0;color:var(--mute);font-weight:400}
+.tool-card input:not([type="checkbox"]):not([type="range"]):not([type="color"]),.tool-card select,.tool-card textarea{width:100%;min-height:44px;padding:.65rem .8rem;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18);color:var(--ink);font:inherit}
+.tool-card input[type="checkbox"]{accent-color:var(--a)}
+.tool-card input[type="range"]{width:100%;accent-color:var(--a)}
+.tool-card input[type="color"]{width:100%;height:44px;padding:.2rem;border:1px solid var(--line);border-radius:12px;background:transparent}
+.tool-card :focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.tool-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.7rem}
+.tool-action{min-height:42px;padding:.6rem 1rem;border:1px solid var(--line);border-radius:999px;background:linear-gradient(110deg,var(--b),var(--a));color:#fff;font:600 1rem 'Outfit',sans-serif;cursor:pointer}
+.tool-action.secondary{background:var(--card);color:var(--ink)}
+.tool-action:disabled{opacity:.5;cursor:not-allowed}
+.tool-output{min-height:1.5em;margin:.75rem 0 0;color:var(--c);overflow-wrap:anywhere}
+.tool-preview{display:block;max-width:100%;max-height:300px;margin:.7rem auto 0;border-radius:12px}
+.tool-canvas{display:block;width:min(100%,320px);height:auto;margin:.7rem auto;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18)}
+.tool-options{display:flex;flex-wrap:wrap;gap:.5rem .9rem}
+.tool-options label{display:flex;align-items:center;gap:.4rem;margin:.2rem 0}
+.tool-result-box{min-height:2.7rem;padding:.65rem .8rem;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.16);overflow-wrap:anywhere}
+.tool-swatches{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.tool-swatch{width:34px;height:34px;border:2px solid rgba(255,255,255,.65);border-radius:50%;cursor:pointer}
+.flashcard{min-height:150px;display:grid;place-items:center;margin:.8rem 0;padding:1rem;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(112,43,209,.35),rgba(181,108,255,.12));text-align:center}
+.flashcard strong{display:block;font-family:'Syne',sans-serif;font-size:1.5rem}
+.flashcard span{display:block;color:var(--mute);white-space:pre-line}
+.tool-timer{font-family:'Syne',sans-serif;font-size:clamp(2rem,8vw,3rem);font-weight:800;text-align:center;color:var(--c)}
+.tool-action{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.tool-card textarea{min-height:90px;resize:vertical}
+@media(max-width:700px){.tool-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.tool-action{transition:none}}
+.tools-section{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 118px)}
+.tool-search{display:flex;align-items:center;gap:.7rem;max-width:620px;margin:1.2rem 0 .4rem;padding:.45rem .8rem .45rem 1rem;border:1px solid var(--line);border-radius:18px;background:var(--card);backdrop-filter:blur(14px)}
+.tool-search input{width:100%;min-width:0;padding:.75rem .4rem;border:0;outline:0;background:transparent;color:var(--ink);font:inherit}
+.tool-search:focus-within{outline:2px solid var(--c);outline-offset:2px}
+.tool-search-icon{color:var(--c);font-size:1.25rem}
+.tool-search-status{min-height:1.5em;margin:.2rem 0 .8rem;color:var(--mute);font-size:.92rem}
+.tool-card .tool-field{display:block}
+.tool-card .tool-field input:not([type=file]):not([type=range]),.tool-card .tool-field textarea,.tool-card .tool-field select{display:block;margin-top:.35rem}
+.tool-card .tool-field textarea{min-height:82px}
+.tool-btn,.tool-download{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:.65rem .95rem;border:1px solid var(--line);border-radius:999px;background:linear-gradient(110deg,var(--b),var(--a));color:#fff;font:600 .92rem 'Outfit',sans-serif;text-decoration:none;cursor:pointer}
+.tool-btn.secondary{background:var(--card);color:var(--ink)}
+.tool-btn:disabled{opacity:.55;cursor:not-allowed}
+.tool-download[hidden],.tool-output[hidden],.video-tool-preview[hidden],.tool-card[hidden]{display:none!important}
+.tool-status{min-height:1.4em;font-size:.9rem}
+.tool-field #image-quality-note{display:block;color:var(--mute);font-size:.82rem}
+.drop-zone{position:relative;display:grid!important;place-items:center;gap:.35rem;min-height:118px;margin:.7rem 0;padding:1rem;border:1px dashed var(--line);border-radius:18px;background:var(--card);color:var(--mute);text-align:center;cursor:pointer}
+.drop-zone strong{color:var(--ink)}
+.drop-zone:hover,.drop-zone:focus-within{border-color:var(--c);background:rgba(181,108,255,.1)}
+.drop-zone input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+.tool-output-img,.video-tool-preview{display:block;width:100%;max-height:240px;object-fit:contain;margin:.7rem 0;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.resume-preview{min-height:120px;max-height:300px;overflow:auto;padding:1rem;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
+.tool-empty{display:none;padding:1rem;border:1px dashed var(--line);border-radius:16px;color:var(--mute);text-align:center}
+.tool-empty.visible{display:block}
+.tool-card[hidden]{display:none!important}
+@media(max-width:600px){
+ section{padding-left:1rem;padding-right:1rem}
+ .tools{right:max(10px,env(safe-area-inset-right,0px));gap:.35rem}
+ .tb{width:44px;height:44px}
+ .site-nav{width:calc(100% - 1rem);border-radius:18px}
+ h1 .w{white-space:normal}
+ .gal{min-width:0}
+ .gal .g{min-width:0;min-height:0}
+ .g .gallery-hint{max-width:calc(100% - 1rem);padding:.5rem .55rem;font-size:clamp(.65rem,3vw,.8rem);letter-spacing:.03em;white-space:normal;text-align:center}
+ .tool-card{padding:1rem}
+ .tool-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tool-action{min-height:44px}
+ .tool-actions>*{flex:1 1 auto}
+ .tool-btn,.tool-download{min-height:46px}
+ .tool-search{max-width:none}
+ .tool-swatch{width:44px;height:44px}
+}
 
 </style>
 </head>
@@ -403,6 +499,9 @@ footer{letter-spacing:.08em}
 </div>
 <a class="wafab" href="https://wa.me/94740479220" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.100 1 2 1.300 2.300 1.400.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.100.1.600-.1 1.200z"/></svg></a>
 <main>
+<nav class="site-nav" aria-label="Main navigation">
+  <a href="#top">Home</a><a href="#about">About</a><a href="#achievement">Karate</a><a href="#gallery">Gallery</a><a href="#music-player">Music</a><a href="#tools-area">Tools</a><a href="#contact">Contact</a><a href="#top" aria-label="Back to top">↑ Top</a>
+</nav>
 <section id="top">
   <label class="photo" title="Tap to add your photo"><span class="ph" id="ph" style="background-image:url(data:image/jpeg;base64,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)"></span><input type="file" accept="image/*" id="pf" aria-label="Add your photo" style="position:absolute;opacity:0;width:1px;height:1px"></label>
   <p class="brand-kicker">THE PERSONAL UNIVERSE OF YUKTHIKA</p>
@@ -410,6 +509,7 @@ footer{letter-spacing:.08em}
   <p class="brand-tagline">BE DIFFERENT. BE UNLIMITED.</p>
   <div class="role">I’m a <b id="typed"></b><i></i></div>
   <a class="cta" href="#hub">Find me online</a>
+  <a class="tools-jump" href="#tools-area">Open free tools ↓</a>
 </section>
 
 <section class="about rv" id="about">
@@ -452,6 +552,195 @@ footer{letter-spacing:.08em}
 <section class="rv sm" id="tt"><h2>On TikTok</h2><a class="show" href="https://www.tiktok.com/@ffdymox" target="_blank" rel="noopener"><div class="play">▶</div><div><strong>@ffdymox</strong><span>Watch my latest videos</span></div></a></section>
 <section class="rv sm" id="gallery"><h2>Gallery</h2><p class="gallery-note">A little collection of favourite moments. Choose a tile to add your own photo; tap an added photo to view it.</p><div class="gal">
 <label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 1"></label><label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 2"></label><label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 3"></label><label class="g"><span class="gallery-hint">＋ ADD PHOTO</span><input type="file" accept="image/*" aria-label="Add gallery photo 4"></label></div></section>
+<section class="rv sm tools-section" id="tools-area">
+  <h2>Free tools</h2>
+  <p class="tool-lead">Simple tools that run in your browser. Your photos and text stay on this device.</p>
+  <label class="tool-search"><span class="tool-search-icon" aria-hidden="true">⌕</span><span class="sr-only">Search free tools</span><input id="tool-search" type="search" placeholder="Search tools..." autocomplete="off" aria-controls="tool-grid"></label>
+  <p class="tool-search-status" id="tool-search-status" aria-live="polite">12 tools available</p>
+  <div class="tool-grid" id="tool-grid">
+    <article class="tool-card" aria-labelledby="round-timer-title">
+      <h3 id="round-timer-title">Training round &amp; rest timer</h3>
+      <p>Set your round length, rest, and number of rounds. A short beep marks each change.</p>
+      <p class="tool-output" id="timer-audio-status" aria-live="polite">Sound cues work when this browser permits audio playback.</p>
+      <div class="tool-options">
+        <label>Rounds <input id="timer-round-count" type="number" min="1" max="30" value="5"></label>
+        <label>Round seconds <input id="timer-round-seconds" type="number" min="1" max="3600" value="180"></label>
+        <label>Rest seconds <input id="timer-rest-seconds" type="number" min="0" max="1800" value="60"></label>
+      </div>
+      <div class="tool-timer" id="timer-display" aria-live="off">03:00</div>
+      <div class="tool-actions"><button class="tool-action" id="timer-start" type="button">Start</button><button class="tool-action secondary" id="timer-reset" type="button">Reset</button></div>
+      <p class="tool-output" id="timer-status" role="status" aria-live="polite">Ready · Round 1 of 5</p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="resize-title">
+      <h3 id="resize-title">Social image resizer</h3>
+      <p>Resize an image for common TikTok, Instagram, and WhatsApp formats.</p>
+      <label>Choose an image <input id="resize-file" type="file" accept="image/*"></label>
+      <label>Platform size
+        <select id="resize-preset">
+          <option value="1080x1920">TikTok / WhatsApp status · 1080 × 1920</option>
+          <option value="1080x1080">Instagram square · 1080 × 1080</option>
+          <option value="1080x1350">Instagram portrait · 1080 × 1350</option>
+          <option value="640x640">WhatsApp profile · 640 × 640</option>
+        </select>
+      </label>
+      <label>Image fit <select id="resize-fit"><option value="cover">Fill frame (crop edges)</option><option value="contain">Fit whole image</option></select></label>
+      <div class="tool-actions"><button class="tool-action" id="resize-run" type="button">Resize image</button><a class="tool-action secondary" id="resize-download" hidden download="social-image.png">Download PNG</a></div>
+      <img class="tool-preview" id="resize-preview" alt="Resized image preview" hidden>
+      <p class="tool-output" id="resize-status" role="status" aria-live="polite"></p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="crop-title">
+      <h3 id="crop-title">Profile photo circle cropper</h3>
+      <p>Make a circular PNG with a transparent background. Adjust the zoom and position before downloading.</p>
+      <label>Choose a photo <input id="crop-file" type="file" accept="image/*"></label>
+      <canvas class="tool-canvas" id="crop-canvas" width="320" height="320" aria-label="Circular crop preview"></canvas>
+      <div class="tool-options">
+        <label>Zoom <input id="crop-zoom" type="range" min="1" max="3" value="1" step="0.05"></label>
+        <label>Horizontal position <input id="crop-x" type="range" min="-100" max="100" value="0"></label>
+        <label>Vertical position <input id="crop-y" type="range" min="-100" max="100" value="0"></label>
+      </div>
+      <div class="tool-actions"><button class="tool-action" id="crop-download" type="button" disabled>Download circle PNG</button></div>
+      <p class="tool-output" id="crop-status" role="status" aria-live="polite">Choose a photo to begin.</p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="caption-title">
+      <h3 id="caption-title">Caption &amp; hashtag helper</h3>
+      <p>Build a caption from a simple template—no AI service or account required.</p>
+      <label>What is your post about? <input id="caption-topic" type="text" maxlength="100" placeholder="e.g. today's karate training"></label>
+      <label>Template <select id="caption-style"><option value="training">Training moment</option><option value="motivation">Motivation</option><option value="everyday">Everyday moment</option></select></label>
+      <div class="tool-actions"><button class="tool-action" id="caption-generate" type="button">Make caption</button><button class="tool-action secondary" id="caption-copy" type="button">Copy</button></div>
+      <div class="tool-result-box" id="caption-output" role="status" aria-live="polite">Your caption will appear here.</div>
+      <p class="tool-output" id="caption-status" role="status" aria-live="polite"></p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="currency-title">
+      <h3 id="currency-title">LKR currency converter</h3>
+      <p id="currency-source">Rate source: user-entered. No live exchange feed is used.</p>
+      <label>Conversion <select id="currency-direction"><option value="lkr-usd">LKR to USD</option><option value="usd-lkr">USD to LKR</option></select></label>
+      <label>Amount <input id="currency-amount" type="number" min="0" step="any" value="1000"></label>
+      <label>Manual rate (LKR for 1 USD) <input id="currency-rate" type="number" min="0.000001" step="any" placeholder="Enter a rate"></label>
+      <button class="tool-action" id="currency-convert" type="button">Convert</button>
+      <p class="tool-output" id="currency-result" role="status" aria-live="polite">Enter a rate to convert.</p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="password-title">
+      <h3 id="password-title">On-device password generator</h3>
+      <p>Generated locally with your browser’s secure random number generator.</p>
+      <label>Password length <input id="password-length" type="number" min="8" max="64" value="16"></label>
+      <div class="tool-options">
+        <label><input id="password-upper" type="checkbox" checked> Uppercase</label>
+        <label><input id="password-lower" type="checkbox" checked> Lowercase</label>
+        <label><input id="password-numbers" type="checkbox" checked> Numbers</label>
+        <label><input id="password-symbols" type="checkbox" checked> Symbols</label>
+      </div>
+      <div class="tool-actions"><button class="tool-action" id="password-generate" type="button">Generate</button><button class="tool-action secondary" id="password-copy" type="button">Copy</button></div>
+      <output class="tool-result-box" id="password-result">Your password will appear here.</output>
+      <p class="tool-output" id="password-status" role="status" aria-live="polite"></p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="date-title">
+      <h3 id="date-title">Age &amp; countdown calculator</h3>
+      <label>Date of birth <input id="age-birthday" type="date"></label>
+      <button class="tool-action" id="age-calculate" type="button">Calculate age</button>
+      <p class="tool-output" id="age-result" role="status" aria-live="polite"></p>
+      <label>Countdown date <input id="countdown-date" type="date"></label>
+      <label>Event name <input id="countdown-name" type="text" maxlength="50" placeholder="Optional"></label>
+      <button class="tool-action secondary" id="countdown-calculate" type="button">Show countdown</button>
+      <p class="tool-output" id="countdown-result" role="status" aria-live="polite"></p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="color-title">
+      <h3 id="color-title">Color picker &amp; palette</h3>
+      <label>Pick a color <input id="color-picker" type="color" value="#b56cff"></label>
+      <div class="tool-actions"><button class="tool-action secondary" id="color-copy" type="button">Copy HEX</button></div>
+      <p class="tool-output" id="color-value" role="status" aria-live="polite">#B56CFF</p>
+      <div class="tool-swatches" id="color-swatches" aria-label="Suggested colors"></div>
+    </article>
+
+    <article class="tool-card" aria-labelledby="unit-title">
+      <h3 id="unit-title">Unit converter</h3>
+      <label>Category <select id="unit-category"><option value="length">Length</option><option value="mass">Weight</option><option value="temperature">Temperature</option></select></label>
+      <label>Value <input id="unit-value" type="number" step="any" value="1"></label>
+      <div class="tool-options"><label>From <select id="unit-from"></select></label><label>To <select id="unit-to"></select></label></div>
+      <p class="tool-output" id="unit-result" role="status" aria-live="polite"></p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="pdf-title">
+      <h3 id="pdf-title">Photo to PDF</h3>
+      <p>Combine one or more photos into a PDF on this device. Nothing is uploaded.</p>
+      <label>Choose photos <input id="pdf-files" type="file" accept="image/*" multiple></label>
+      <label>Page size <select id="pdf-size"><option value="a4">A4</option><option value="letter">Letter</option></select></label>
+      <button class="tool-action" id="pdf-create" type="button">Create PDF</button>
+      <p class="tool-output" id="pdf-status" role="status" aria-live="polite">Each photo will be placed on its own page.</p>
+    </article>
+
+    <article class="tool-card" aria-labelledby="typing-title">
+      <h3 id="typing-title">Sinhala &amp; English typing helper</h3>
+      <p>Type common Singlish syllables to get a Sinhala-script approximation. This offline helper is rule-based, not a translator.</p>
+      <label>Singlish typing <textarea id="typing-roman" maxlength="1000" placeholder="Try: ayubowan, kohomada, mama"></textarea></label>
+      <label>Sinhala script <textarea id="typing-sinhala" readonly aria-label="Sinhala transliteration result"></textarea></label>
+      <div class="tool-actions"><button class="tool-action secondary" id="typing-copy" type="button">Copy Sinhala</button></div>
+      <p class="tool-output" id="typing-status" role="status" aria-live="polite"></p>
+      <label>English text <textarea id="typing-english" maxlength="1000" placeholder="Write or edit English text here"></textarea></label>
+    </article>
+
+    <article class="tool-card" aria-labelledby="karate-title">
+      <h3 id="karate-title">Karate words · 日本語 / English / සිංහල</h3>
+      <p>Flip through a few common karate terms.</p>
+      <div class="flashcard" id="karate-card" aria-live="polite"><div><strong id="karate-front">空手</strong><span id="karate-back" hidden></span></div></div>
+      <div class="tool-actions"><button class="tool-action secondary" id="karate-prev" type="button">Previous</button><button class="tool-action" id="karate-flip" type="button">Show meaning</button><button class="tool-action secondary" id="karate-next" type="button">Next</button></div>
+      <p class="tool-output" id="karate-count" aria-live="polite"></p>
+    </article>
+    <article class="tool-card" data-search="qr code generator link url scan download">
+      <h3>QR Code Generator</h3><p>Create a scannable QR code for a link or short message.</p>
+      <label class="tool-field" for="qr-tool-text">Text or URL<input id="qr-tool-text" type="text" maxlength="1200" value="https://yukthika0904.github.io/yukthika-website/"></label>
+      <div class="tool-actions"><button class="tool-btn" id="qr-tool-generate" type="button">Generate QR code</button></div>
+      <div id="tool-qr" aria-live="polite"></div><a class="tool-download" id="qr-tool-download" hidden>Download QR code</a>
+      <p class="tool-status" id="qr-tool-status" aria-live="polite"></p>
+    </article>
+    <article class="tool-card" data-search="text to speech speak voice reader read aloud">
+      <h3>Text to Speech</h3><p>Let your browser read text aloud. Available voices depend on your device.</p>
+      <label class="tool-field" for="speech-text">Text<textarea id="speech-text" maxlength="5000" placeholder="Type something to read aloud..."></textarea></label>
+      <label class="tool-field" for="speech-voice">Voice<select id="speech-voice"><option value="">Default voice</option></select></label>
+      <label class="tool-field" for="speech-rate">Speed <span id="speech-rate-value">1.0×</span><input id="speech-rate" type="range" min="0.6" max="1.5" step="0.1" value="1"></label>
+      <div class="tool-actions"><button class="tool-btn" id="speech-play" type="button">Speak</button><button class="tool-btn secondary" id="speech-stop" type="button">Stop</button></div>
+      <p class="tool-status" id="speech-status" aria-live="polite"></p>
+    </article>
+    <article class="tool-card" data-search="word counter character sentence reading time count text">
+      <h3>Word Counter</h3><p>Count words, characters, sentences, and estimated reading time.</p>
+      <label class="tool-field" for="word-input">Your text<textarea id="word-input" maxlength="50000" placeholder="Paste or type your text..."></textarea></label>
+      <p class="tool-status" id="word-result" aria-live="polite">0 words · 0 characters · 0 sentences · 0 min read</p>
+    </article>
+    <article class="tool-card" data-search="image photo compressor compress optimize webp jpeg png">
+      <h3>Image Compressor</h3><p>Compress an image locally and save a smaller copy. Maximum input size: 20 MB.</p>
+      <label class="drop-zone" id="image-drop" for="image-file"><strong>Choose an image from your device</strong><span>Files stay on this device</span><input id="image-file" type="file" accept="image/*" aria-label="Choose image to compress"></label>
+      <label class="tool-field" for="image-format">Output format<select id="image-format"><option value="image/jpeg">JPEG (works on iPhone)</option><option value="image/webp">WebP (if supported)</option><option value="image/png">PNG (lossless)</option></select></label>
+      <label class="tool-field" for="image-quality">Quality <span id="image-quality-value">80%</span><input id="image-quality" type="range" min="0.3" max="1" step="0.05" value="0.8"><span id="image-quality-note">Lower quality makes smaller JPEG/WebP files.</span></label>
+      <div class="tool-actions"><button class="tool-btn" id="image-compress" type="button" disabled>Compress image</button></div>
+      <p class="tool-status" id="image-status" aria-live="polite"></p><img class="tool-output-img" id="image-preview" alt="Compressed image preview" hidden><a class="tool-download" id="image-download" hidden>Download compressed image</a>
+    </article>
+    <article class="tool-card" data-search="resume builder cv job application career print pdf template">
+      <h3>Resume Builder</h3><p>A guided, template-based helper. No paid AI or API—review details for accuracy before sharing.</p>
+      <label class="tool-field" for="resume-name">Full name<input id="resume-name" maxlength="100" placeholder="Your name"></label>
+      <label class="tool-field" for="resume-contact">Email or phone<input id="resume-contact" maxlength="150" placeholder="Contact details"></label>
+      <label class="tool-field" for="resume-role">Role you want<input id="resume-role" maxlength="100" placeholder="e.g. Student, Web Designer"></label>
+      <label class="tool-field" for="resume-skills">Skills<textarea id="resume-skills" maxlength="1000" placeholder="Separate skills with commas"></textarea></label>
+      <label class="tool-field" for="resume-education">Education and experience<textarea id="resume-education" maxlength="2000" placeholder="Add accurate details"></textarea></label>
+      <div class="tool-actions"><button class="tool-btn" id="resume-build" type="button">Build resume</button><button class="tool-btn secondary" id="resume-print" type="button" disabled>Print / Save PDF</button><a class="tool-download" id="resume-download" hidden>Download .txt</a></div>
+      <pre class="resume-preview" id="resume-preview" aria-live="polite">Your resume preview will appear here.</pre><p class="tool-status" id="resume-status" aria-live="polite"></p>
+    </article>
+    <article class="tool-card" data-search="video to audio extract sound webm media">
+      <h3>Video to Audio</h3><p>Extract audio locally as an iPhone-friendly M4A. The first conversion downloads about 30 MB of FFmpeg WebAssembly from a CDN; it may be slow or unavailable on some phones. Videos are not uploaded. For mobile reliability, choose a video under 100 MB and use a stable connection.</p>
+      <label class="drop-zone" id="video-drop" for="video-file"><strong>Choose a video from your device</strong><span>Files stay on this device</span><input id="video-file" type="file" accept="video/*,.mov,.mkv,.webm,.avi,.3gp" aria-label="Choose video to extract audio"></label>
+      <video class="video-tool-preview" id="video-preview" controls playsinline hidden></video>
+      <div class="tool-actions"><button class="tool-btn" id="video-extract" type="button" disabled>Extract audio</button><button class="tool-btn secondary" id="video-stop" type="button" disabled>Stop</button></div>
+      <progress id="video-progress" max="100" value="0" hidden aria-label="Video conversion progress"></progress><p class="tool-status" id="video-progress-text" hidden></p>
+      <p class="tool-status" id="video-status" aria-live="polite"></p><a class="tool-download" id="video-download" hidden>Download audio</a>
+    </article>
+  </div>
+  <p class="tool-empty" id="tool-empty">No tools match that search. Try another word.</p>
+</section>
 <section class="rv sm" id="friends"><h2>Things I love</h2><div class="tm"><div class="tmt" id="tmt">
 <div class="tmc">Karate 🥋 Discipline, focus and respect in every move.<small>Thing I love 1</small></div>
 <div class="tmc">Music 🎵 “Sada Mithuri” is my favorite song.<small>Thing I love 2</small></div>
@@ -474,7 +763,8 @@ footer{letter-spacing:.08em}
 (function(){
   var h=document.getElementById('name'),t=h.textContent,i=0;h.textContent='';h.setAttribute('aria-label',t);
   if(matchMedia('(prefers-reduced-motion: reduce)').matches){h.textContent=t;return}
-  t.split(' ').forEach(function(word){
+  t.split(' ').forEach(function(word,wordIndex){
+    if(wordIndex)h.appendChild(document.createTextNode(' '));
     var w=document.createElement('span');w.className='w';w.setAttribute('aria-hidden','true');
     word.split('').forEach(function(ch){var l=document.createElement('span');l.className='l';l.textContent=ch;l.style.animationDelay=(1700+i++*55)+'ms';w.appendChild(l)});
     h.appendChild(w);
@@ -678,8 +968,12 @@ document.querySelectorAll('.g input').forEach(function(i,index){
     if(t<=0){run=false;b.textContent='Play again';b.style.display='';sc.textContent='Time’s up! Score '+score;g.clearRect(0,0,c.width,c.height);return}
     requestAnimationFrame(loop)}
   b.addEventListener('click',function(){score=0;t=20;S=[];keyboardX=c.width/2;run=true;b.style.display='none';last=performance.now();c.focus();requestAnimationFrame(loop)});
-  c.addEventListener('pointerdown',function(e){if(!run)return;var r=c.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;
-    for(var i=0;i<S.length;i++)if(Math.hypot(S[i].x-px,S[i].y-py)<32){S.splice(i,1);score++;burst(e.clientX,e.clientY,12);break}});
+  function catchAt(clientX,clientY){
+    if(!run)return;var r=c.getBoundingClientRect(),px=clientX-r.left,py=clientY-r.top;
+    for(var i=0;i<S.length;i++)if(Math.hypot(S[i].x-px,S[i].y-py)<32){S.splice(i,1);score++;burst(clientX,clientY,12);break}
+  }
+  if(window.PointerEvent)c.addEventListener('pointerdown',function(e){catchAt(e.clientX,e.clientY)});
+  else c.addEventListener('touchstart',function(e){if(!run)return;e.preventDefault();var touch=e.changedTouches[0];catchAt(touch.clientX,touch.clientY)},{passive:false});
   c.addEventListener('keydown',function(e){
     if(!run)return;
     if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
@@ -765,6 +1059,667 @@ document.querySelectorAll('.fl').forEach(function(b){b.addEventListener('click',
         if(l<95){x.globalAlpha=(1-l/95)*.35;x.strokeStyle=p.c;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
     });requestAnimationFrame(draw)}
   draw();
+})();
+// Free browser-based utilities
+(function(){
+  function byId(id){return document.getElementById(id)}
+  function say(id,text){byId(id).textContent=text}
+  function copyText(text){
+    if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(text);
+    var field=document.createElement('textarea');field.value=text;field.setAttribute('readonly','');
+    field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();
+    var copied=false;try{copied=document.execCommand('copy')}catch(err){}
+    field.remove();return copied?Promise.resolve():Promise.reject(new Error('Copy is unavailable in this browser.'));
+  }
+  function canvasToBlob(canvas,type,quality,callback){
+    if(canvas.toBlob){canvas.toBlob(callback,type,quality);return}
+    try{
+      var binary=atob(canvas.toDataURL(type,quality).split(',')[1]),data=new Uint8Array(binary.length);
+      for(var i=0;i<binary.length;i++)data[i]=binary.charCodeAt(i);
+      callback(new Blob([data],{type:type}))
+    }catch(err){callback(null)}
+  }
+  function formatClock(seconds){var m=Math.floor(seconds/60),s=seconds%60;return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+
+  // Round and rest timer
+  (function(){
+    var count=byId('timer-round-count'),roundInput=byId('timer-round-seconds'),restInput=byId('timer-rest-seconds');
+    var display=byId('timer-display'),start=byId('timer-start'),interval=0,deadline=0,remaining=0,round=1,phase='round',running=false,started=false,audioContext=null,audioReady=false;
+    function validSettings(){
+      var rounds=Number(count.value),roundSeconds=Number(roundInput.value),restSeconds=Number(restInput.value);
+      if(!Number.isInteger(rounds)||rounds<1||rounds>30||!Number.isInteger(roundSeconds)||roundSeconds<1||roundSeconds>3600||!Number.isInteger(restSeconds)||restSeconds<0||restSeconds>1800){
+        say('timer-status','Use 1–30 rounds, 1–3600 round seconds, and 0–1800 rest seconds.');return null
+      }
+      return{rounds:rounds,roundSeconds:roundSeconds,restSeconds:restSeconds}
+    }
+    function beep(){
+      if(audioReady&&audioContext){
+        try{
+          var osc=audioContext.createOscillator(),gain=audioContext.createGain(),now=audioContext.currentTime;
+          osc.frequency.value=phase==='rest'?660:880;gain.gain.setValueAtTime(.14,now);
+          gain.gain.exponentialRampToValueAtTime(.001,now+.22);
+          osc.connect(gain);gain.connect(audioContext.destination);osc.start(now);osc.stop(now+.23);return
+        }catch(err){audioReady=false;say('timer-audio-status','Audio was blocked; the visual timer continues.')}
+      }
+      if(navigator.vibrate)navigator.vibrate(120)
+    }
+    function prepareAudio(){
+      var Audio=window.AudioContext||window.webkitAudioContext;
+      if(!Audio){audioReady=false;say('timer-audio-status',navigator.vibrate?'Audio unavailable; vibration will signal transitions.':'Audio unavailable; the visual timer will continue.');return}
+      try{
+        if(!audioContext)audioContext=new Audio();
+        audioReady=true;
+        if(audioContext.state==='suspended'&&audioContext.resume){
+          var resumed=audioContext.resume();if(resumed&&resumed.catch)resumed.catch(function(){audioReady=false;say('timer-audio-status','Audio was blocked; the visual timer continues.')})
+        }
+        say('timer-audio-status','Sound cues are enabled while this page stays open.')
+      }catch(err){audioReady=false;say('timer-audio-status','Audio unavailable; the visual timer will continue.')}
+    }
+    function finish(){
+      clearInterval(interval);running=false;started=false;start.textContent='Start';display.textContent='00:00';
+      say('timer-status','Training complete. Great work!');beep()
+    }
+    function transition(){
+      var settings=validSettings();if(!settings){clearInterval(interval);running=false;start.textContent='Start';return}
+      if(phase==='round'&&settings.restSeconds>0){phase='rest';remaining=settings.restSeconds;say('timer-status','Rest · Round '+round+' of '+settings.rounds);beep()}
+      else if(round<settings.rounds){round++;phase='round';remaining=settings.roundSeconds;say('timer-status','Round '+round+' of '+settings.rounds);beep()}
+      else{finish();return}
+      deadline=Date.now()+remaining*1000;display.textContent=formatClock(remaining)
+    }
+    function tick(){
+      remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));display.textContent=formatClock(remaining);
+      if(remaining===0)transition()
+    }
+    function reset(){
+      clearInterval(interval);interval=0;running=false;started=false;round=1;phase='round';
+      var settings=validSettings();remaining=settings?settings.roundSeconds:0;
+      display.textContent=formatClock(remaining);start.textContent='Start';
+      if(settings)say('timer-status','Ready · Round 1 of '+settings.rounds)
+    }
+    [count,roundInput,restInput].forEach(function(input){input.addEventListener('change',function(){if(!running)reset()})});
+    start.addEventListener('click',function(){
+      if(running){remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));clearInterval(interval);running=false;start.textContent='Resume';say('timer-status','Paused · '+(phase==='rest'?'Rest':'Round '+round));return}
+      var settings=validSettings();if(!settings)return;
+      prepareAudio();
+      if(!started){round=1;phase='round';remaining=settings.roundSeconds;started=true}
+      if(remaining<=0){remaining=settings.roundSeconds;phase='round';round=1;started=true}
+      deadline=Date.now()+remaining*1000;running=true;start.textContent='Pause';
+      say('timer-status',(phase==='rest'?'Rest':'Round '+round)+' · Round '+round+' of '+settings.rounds);
+      tick();interval=setInterval(tick,200)
+    });
+    byId('timer-reset').addEventListener('click',reset);reset()
+  })();
+
+  // Social image resizer
+  (function(){
+    var file=byId('resize-file'),preview=byId('resize-preview'),download=byId('resize-download'),lastUrl='';
+    function clear(){if(lastUrl)URL.revokeObjectURL(lastUrl);lastUrl='';preview.removeAttribute('src');preview.hidden=true;download.hidden=true}
+    file.addEventListener('change',function(){clear();say('resize-status','')});
+    byId('resize-run').addEventListener('click',function(){
+      var photo=file.files&&file.files[0];if(!photo){say('resize-status','Choose an image first.');return}
+      if(!photo.type.match(/^image\//)||photo.size>20*1024*1024){say('resize-status','Choose an image smaller than 20 MB.');return}
+      var url=URL.createObjectURL(photo),image=new Image();
+      image.onload=function(){
+        var dims=byId('resize-preset').value.split('x').map(Number),w=dims[0],h=dims[1],canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');
+        canvas.width=w;canvas.height=h;ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);
+        var scale=byId('resize-fit').value==='cover'?Math.max(w/image.width,h/image.height):Math.min(w/image.width,h/image.height);
+        var dw=image.width*scale,dh=image.height*scale;ctx.drawImage(image,(w-dw)/2,(h-dh)/2,dw,dh);
+        canvasToBlob(canvas,'image/png',undefined,function(blob){
+          URL.revokeObjectURL(url);
+          if(!blob){say('resize-status','This image could not be exported.');return}
+          clear();lastUrl=URL.createObjectURL(blob);preview.src=lastUrl;preview.hidden=false;download.href=lastUrl;
+          download.download='social-image-'+w+'x'+h+'.png';download.hidden=false;say('resize-status','Ready · '+w+' × '+h+' PNG')
+        },'image/png')
+      };
+      image.onerror=function(){URL.revokeObjectURL(url);say('resize-status','This image could not be opened.')};image.src=url
+    });
+    window.addEventListener('beforeunload',clear)
+  })();
+
+  // Circular profile crop
+  (function(){
+    var file=byId('crop-file'),canvas=byId('crop-canvas'),ctx=canvas.getContext('2d'),image=null,sourceUrl='',downloadUrl='';
+    function draw(){
+      ctx.clearRect(0,0,canvas.width,canvas.height);if(!image)return;
+      var size=canvas.width,scale=Math.max(size/image.width,size/image.height)*Number(byId('crop-zoom').value);
+      var w=image.width*scale,h=image.height*scale,x=(size-w)/2+(size-w)*Number(byId('crop-x').value)/100,y=(size-h)/2+(size-h)*Number(byId('crop-y').value)/100;
+      ctx.save();ctx.beginPath();ctx.arc(size/2,size/2,size/2,0,Math.PI*2);ctx.clip();ctx.drawImage(image,x,y,w,h);ctx.restore()
+    }
+    file.addEventListener('change',function(){
+      var photo=file.files&&file.files[0];image=null;draw();byId('crop-download').disabled=true;
+      if(sourceUrl)URL.revokeObjectURL(sourceUrl);
+      if(!photo){say('crop-status','Choose a photo to begin.');return}
+      if(!photo.type.match(/^image\//)||photo.size>20*1024*1024){say('crop-status','Choose an image smaller than 20 MB.');return}
+      sourceUrl=URL.createObjectURL(photo);var next=new Image();
+      next.onload=function(){image=next;byId('crop-zoom').value='1';byId('crop-x').value='0';byId('crop-y').value='0';draw();byId('crop-download').disabled=false;say('crop-status','Adjust the crop, then download your PNG.')};
+      next.onerror=function(){say('crop-status','This image could not be opened.')};next.src=sourceUrl
+    });
+    ['crop-zoom','crop-x','crop-y'].forEach(function(id){byId(id).addEventListener('input',draw)});
+    byId('crop-download').addEventListener('click',function(){
+      if(!image)return;
+      canvasToBlob(canvas,'image/png',undefined,function(blob){
+        if(!blob){say('crop-status','The crop could not be exported.');return}
+        if(downloadUrl)URL.revokeObjectURL(downloadUrl);downloadUrl=URL.createObjectURL(blob);
+        var a=document.createElement('a');a.href=downloadUrl;a.download='profile-circle.png';a.click();say('crop-status','Circle PNG downloaded.')
+      },'image/png')
+    });
+    window.addEventListener('beforeunload',function(){if(sourceUrl)URL.revokeObjectURL(sourceUrl);if(downloadUrl)URL.revokeObjectURL(downloadUrl)})
+  })();
+
+  // Caption templates
+  (function(){
+    var templates={
+      training:['Putting in the work','Progress, one round at a time.','#Karate #Training #Discipline #SriLanka'],
+      motivation:['Keep showing up','Small steps, strong spirit.','#KeepGoing #StayFocused #Motivation'],
+      everyday:['A little moment from today','Collecting memories and good energy.','#EverydayMoments #GoodVibes #SriLanka']
+    };
+    byId('caption-generate').addEventListener('click',function(){
+      var topic=byId('caption-topic').value.trim(),t=templates[byId('caption-style').value];
+      byId('caption-output').textContent=t[0]+(topic?' — '+topic:'')+'. '+t[1]+'\n\n'+t[2];say('caption-status','')
+    });
+    byId('caption-copy').addEventListener('click',function(){
+      var text=byId('caption-output').textContent;
+      if(text==='Your caption will appear here.'){say('caption-status','Make a caption first.');return}
+      copyText(text).then(function(){say('caption-status','Caption copied to clipboard.')}).catch(function(){say('caption-status','Copy is unavailable in this browser.')})
+    })
+  })();
+
+  // Manual LKR conversion; no rate is fetched or assumed.
+  (function(){
+    byId('currency-convert').addEventListener('click',function(){
+      var amount=Number(byId('currency-amount').value),rate=Number(byId('currency-rate').value),direction=byId('currency-direction').value;
+      if(!Number.isFinite(amount)||amount<0||!Number.isFinite(rate)||rate<=0){say('currency-result','Enter a non-negative amount and a valid user-entered LKR-per-USD rate.');return}
+      var result=direction==='lkr-usd'?amount/rate:amount*rate;
+      var currency=direction==='lkr-usd'?'USD':'LKR';
+      say('currency-result',new Intl.NumberFormat('en-US',{style:'currency',currency:currency,maximumFractionDigits:2}).format(result)+' · using your entered rate')
+    })
+  })();
+
+  // Secure local password generation
+  (function(){
+    function randomIndex(max){
+      var ceiling=Math.floor(4294967296/max)*max,buffer=new Uint32Array(1),value;
+      do{crypto.getRandomValues(buffer);value=buffer[0]}while(value>=ceiling);
+      return value%max
+    }
+    byId('password-generate').addEventListener('click',function(){
+      var length=Number(byId('password-length').value),sets=[];
+      if(!Number.isInteger(length)||length<8||length>64){say('password-result','Choose a length from 8 to 64.');return}
+      if(!window.crypto||!crypto.getRandomValues){say('password-result','Secure password generation is not available in this browser.');return}
+      if(byId('password-upper').checked)sets.push('ABCDEFGHJKLMNPQRSTUVWXYZ');
+      if(byId('password-lower').checked)sets.push('abcdefghijkmnopqrstuvwxyz');
+      if(byId('password-numbers').checked)sets.push('23456789');
+      if(byId('password-symbols').checked)sets.push('!@#$%^&*()-_=+[]{}?');
+      if(!sets.length){say('password-result','Select at least one character type.');return}
+      if(length<sets.length){say('password-result','Increase the length to fit each selected character type.');return}
+      var all=sets.join(''),chars=sets.map(function(set){return set[randomIndex(set.length)]});
+      while(chars.length<length)chars.push(all[randomIndex(all.length)]);
+      for(var i=chars.length-1;i>0;i--){var j=randomIndex(i+1),tmp=chars[i];chars[i]=chars[j];chars[j]=tmp}
+      byId('password-result').textContent=chars.join('')
+    });
+    byId('password-copy').addEventListener('click',function(){
+      var value=byId('password-result').textContent;
+      if(value==='Your password will appear here.'||!value){say('password-status','Generate a password first.');return}
+      copyText(value).then(function(){say('password-status','Password copied.')}).catch(function(){say('password-status','Copy is unavailable in this browser.')})
+    })
+  })();
+
+  // Age and countdown dates
+  (function(){
+    byId('age-calculate').addEventListener('click',function(){
+      var value=byId('age-birthday').value;if(!value){say('age-result','Choose your date of birth.');return}
+      var birth=new Date(value+'T00:00:00'),today=new Date();today.setHours(0,0,0,0);
+      if(Number.isNaN(birth.getTime())||birth>today){say('age-result','Enter a valid birth date that is not in the future.');return}
+      var years=today.getFullYear()-birth.getFullYear(),months=today.getMonth()-birth.getMonth(),days=today.getDate()-birth.getDate();
+      if(days<0){months--;days+=new Date(today.getFullYear(),today.getMonth(),0).getDate()}
+      if(months<0){years--;months+=12}
+      say('age-result',years+' years, '+months+' months, '+days+' days')
+    });
+    byId('countdown-calculate').addEventListener('click',function(){
+      var value=byId('countdown-date').value;if(!value){say('countdown-result','Choose a date to count down to.');return}
+      var target=new Date(value+'T00:00:00'),now=new Date();
+      if(Number.isNaN(target.getTime())){say('countdown-result','Enter a valid date.');return}
+      var diff=target.getTime()-now.getTime(),name=byId('countdown-name').value.trim();
+      if(diff<0){say('countdown-result',(name?name+' · ':'')+'That date has passed.');return}
+      var days=Math.floor(diff/86400000),hours=Math.floor(diff%86400000/3600000),minutes=Math.floor(diff%3600000/60000);
+      say('countdown-result',(name?name+': ':'')+days+' days, '+hours+' hours, '+minutes+' minutes to go.')
+    })
+  })();
+
+  // Color picker and quick palette
+  (function(){
+    var picker=byId('color-picker'),swatches=['#B56CFF','#702BD1','#E2C5FF','#FF3D81','#00C2D1','#25D366','#FFD23F','#1A1240'];
+    function update(){say('color-value',picker.value.toUpperCase())}
+    picker.addEventListener('input',update);update();
+    swatches.forEach(function(color){
+      var button=document.createElement('button');button.type='button';button.className='tool-swatch';button.style.backgroundColor=color;
+      button.setAttribute('aria-label','Use color '+color);button.title=color;
+      button.addEventListener('click',function(){picker.value=color.toLowerCase();update()});byId('color-swatches').appendChild(button)
+    });
+    byId('color-copy').addEventListener('click',function(){
+      copyText(picker.value.toUpperCase()).then(function(){say('color-value',picker.value.toUpperCase()+' · copied')}).catch(function(){say('color-value','Copy is unavailable in this browser.')})
+    })
+  })();
+
+  // Unit converter
+  (function(){
+    var units={
+      length:{m:1,km:1000,cm:.01,mm:.001,mi:1609.344,ft:.3048,in:.0254},
+      mass:{kg:1,g:.001,lb:.45359237,oz:.028349523125}
+    },labels={m:'Meters',km:'Kilometers',cm:'Centimeters',mm:'Millimeters',mi:'Miles',ft:'Feet',in:'Inches',kg:'Kilograms',g:'Grams',lb:'Pounds',oz:'Ounces',c:'Celsius',f:'Fahrenheit',k:'Kelvin'};
+    function fill(){
+      var category=byId('unit-category').value,list=category==='temperature'?['c','f','k']:Object.keys(units[category]);
+      ['unit-from','unit-to'].forEach(function(id,index){
+        var select=byId(id);select.innerHTML='';
+        list.forEach(function(unit){var option=document.createElement('option');option.value=unit;option.textContent=labels[unit];select.appendChild(option)});
+        select.value=list[index===0?0:Math.min(1,list.length-1)]
+      });convert()
+    }
+    function convert(){
+      var value=Number(byId('unit-value').value),from=byId('unit-from').value,to=byId('unit-to').value,category=byId('unit-category').value;
+      if(byId('unit-value').value===''||!Number.isFinite(value)){say('unit-result','Enter a valid number.');return}
+      var result=value;
+      if(category==='temperature'){
+        var c=from==='c'?value:from==='f'?(value-32)*5/9:value-273.15;
+        result=to==='c'?c:to==='f'?c*9/5+32:c+273.15
+      }else result=value*units[category][from]/units[category][to];
+      say('unit-result',new Intl.NumberFormat(undefined,{maximumSignificantDigits:8}).format(result)+' '+labels[to])
+    }
+    byId('unit-category').addEventListener('change',fill);
+    ['unit-value','unit-from','unit-to'].forEach(function(id){byId(id).addEventListener('input',convert);byId(id).addEventListener('change',convert)});
+    fill()
+  })();
+
+  // Create a small local PDF with one image per page.
+  (function(){
+    function bytes(text){var out=new Uint8Array(text.length);for(var i=0;i<text.length;i++)out[i]=text.charCodeAt(i);return out}
+    function join(parts){
+      var size=parts.reduce(function(sum,part){return sum+part.length},0),out=new Uint8Array(size),offset=0;
+      parts.forEach(function(part){out.set(part,offset);offset+=part.length});return out
+    }
+    function loadPhoto(file){
+      return new Promise(function(resolve,reject){
+        var url=URL.createObjectURL(file),image=new Image();
+        image.onload=function(){URL.revokeObjectURL(url);resolve(image)};
+        image.onerror=function(){URL.revokeObjectURL(url);reject(new Error('Could not open '+file.name))};image.src=url
+      })
+    }
+    function makePdf(images,size){
+      var paper=size==='letter'?[612,792]:[595.28,841.89],objects=[],pages=[];
+      objects[1]=bytes('<< /Type /Catalog /Pages 2 0 R >>');
+      for(var i=0;i<images.length;i++){
+        var image=images[i],w=paper[0],h=paper[1];
+        if(image.width>image.height){var swap=w;w=h;h=swap}
+        var scale=Math.min(w/image.width,h/image.height),dw=image.width*scale,dh=image.height*scale,x=(w-dw)/2,y=(h-dh)/2;
+        var pageId=3+i*3,contentId=pageId+1,imageId=pageId+2;
+        pages.push(pageId+' 0 R');
+        var content='q '+dw.toFixed(2)+' 0 0 '+dh.toFixed(2)+' '+x.toFixed(2)+' '+y.toFixed(2)+' cm /Im0 Do Q';
+        var jpeg=images[i].jpeg;
+        objects[pageId]=bytes('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+w+' '+h+'] /Resources << /XObject << /Im0 '+imageId+' 0 R >> >> /Contents '+contentId+' 0 R >>');
+          objects[contentId]=bytes('<< /Length '+content.length+' >>\nstream\n'+content+'\nendstream');
+          objects[imageId]=join([bytes('<< /Type /XObject /Subtype /Image /Width '+image.width+' /Height '+image.height+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+jpeg.length+' >>\nstream\n'),jpeg,bytes('\nendstream')])
+      }
+      objects[2]=bytes('<< /Type /Pages /Kids ['+pages.join(' ')+'] /Count '+images.length+' >>');
+        var header=bytes('%PDF-1.4\n'),parts=[header],offset=header.length,offsets=[0];
+      for(var id=1;id<objects.length;id++){
+          offsets[id]=offset;var obj=join([bytes(id+' 0 obj\n'),objects[id],bytes('\nendobj\n')]);
+        parts.push(obj);offset+=obj.length
+      }
+        var xrefOffset=offset,xref='xref\n0 '+objects.length+'\n0000000000 65535 f \n';
+        for(var ref=1;ref<objects.length;ref++)xref+=String(offsets[ref]).padStart(10,'0')+' 00000 n \n';
+        xref+='trailer\n<< /Size '+objects.length+' /Root 1 0 R >>\nstartxref\n'+xrefOffset+'\n%%EOF';
+      parts.push(bytes(xref));return new Blob([join(parts)],{type:'application/pdf'})
+    }
+    byId('pdf-create').addEventListener('click',function(){
+      var files=Array.from(byId('pdf-files').files||[]),button=byId('pdf-create');
+      if(!files.length){say('pdf-status','Choose one or more images first.');return}
+      if(files.length>10||files.some(function(file){return !file.type.match(/^image\//)||file.size>10*1024*1024})||files.reduce(function(total,file){return total+file.size},0)>40*1024*1024){
+        say('pdf-status','Choose up to 10 images, each under 10 MB and 40 MB total.');return
+      }
+      button.disabled=true;say('pdf-status','Preparing your PDF locally…');
+      Promise.all(files.map(function(file){
+        return loadPhoto(file).then(function(image){
+          var max=2400,scale=Math.min(1,max/Math.max(image.width,image.height)),canvas=document.createElement('canvas');
+          canvas.width=Math.max(1,Math.round(image.width*scale));canvas.height=Math.max(1,Math.round(image.height*scale));
+          canvas.getContext('2d').drawImage(image,0,0,canvas.width,canvas.height);
+          var data=canvas.toDataURL('image/jpeg',.9),base64=data.split(',')[1],binary=atob(base64),jpeg=new Uint8Array(binary.length);
+          for(var i=0;i<binary.length;i++)jpeg[i]=binary.charCodeAt(i);
+          return{width:canvas.width,height:canvas.height,jpeg:jpeg}
+        })
+      })).then(function(images){
+        var blob=makePdf(images,byId('pdf-size').value),url=URL.createObjectURL(blob),a=document.createElement('a');
+        a.href=url;a.download='photos.pdf';a.click();setTimeout(function(){URL.revokeObjectURL(url)},1000);
+        say('pdf-status','PDF created and downloaded · '+images.length+' page'+(images.length===1?'':'s'))
+      }).catch(function(err){say('pdf-status',err.message||'The PDF could not be created.')}).then(function(){button.disabled=false})
+    })
+  })();
+
+  // Rule-based Singlish to Sinhala transliteration.
+  (function(){
+    var consonants={kh:'ඛ',gh:'ඝ',ch:'ච',sh:'ශ',th:'ත',dh:'ධ',ph:'ඵ',bh:'භ',ng:'ඟ',ny:'ඤ',jn:'ඥ',k:'ක',g:'ග',c:'ච',j:'ජ',t:'ත',d:'ද',p:'ප',b:'බ',m:'ම',n:'න',y:'ය',r:'ර',l:'ල',w:'ව',v:'ව',s:'ස',h:'හ',f:'ෆ',z:'ස',q:'ක',x:'ක්ස'};
+    var vowels=[
+      ['aa','ආ','ා'],['ii','ඊ','ී'],['ee','ඒ','ේ'],['uu','ඌ','ූ'],['oo','ඕ','ෝ'],['ai','ඓ','ෛ'],['au','ඖ','ෞ'],
+      ['a','අ',''],['i','ඉ','ි'],['e','එ','ෙ'],['u','උ','ු'],['o','ඔ','ො']
+    ];
+    var examples={ayubowan:'ආයුබෝවන්',kohomada:'කොහොමද',mama:'මම',oyaa:'ඔයා',oya:'ඔයා',hari:'හරි',istuti:'ස්තුතියි'};
+    function transliterateWord(word){
+      var lower=word.toLowerCase();if(examples[lower])return examples[lower];
+      var out='',i=0;
+      while(i<lower.length){
+        var vowel=null;
+        for(var v=0;v<vowels.length;v++)if(lower.slice(i,i+vowels[v][0].length)===vowels[v][0]){vowel=vowels[v];break}
+        if(vowel){out+=out.length?vowel[2]:vowel[1];i+=vowel[0].length;continue}
+        var key='';
+        for(var len=2;len>0;len--){var candidate=lower.slice(i,i+len);if(consonants[candidate]){key=candidate;break}}
+        if(key){
+          var base=consonants[key];i+=key.length;var next=null;
+          for(var vv=0;vv<vowels.length;vv++)if(lower.slice(i,i+vowels[vv][0].length)===vowels[vv][0]){next=vowels[vv];break}
+          out+=base;if(next){out+=next[2];i+=next[0].length}
+        }else{out+=word[i];i++}
+      }
+      return out
+    }
+    function transliterate(text){return text.replace(/[A-Za-z]+/g,function(word){return transliterateWord(word)})}
+    byId('typing-roman').addEventListener('input',function(){byId('typing-sinhala').value=transliterate(this.value)});
+    byId('typing-copy').addEventListener('click',function(){
+      var text=byId('typing-sinhala').value;if(!text){say('typing-status','Type Singlish first.');return}
+      copyText(text).then(function(){say('typing-status','Sinhala text copied.')}).catch(function(){say('typing-status','Copy is unavailable in this browser.')})
+    })
+  })();
+
+  // Japanese, English, and Sinhala karate flashcards.
+  (function(){
+    var cards=[
+      ['空手','karate','කරාතේ'],['道場','dojo','පුහුණු ශාලාව'],['先生','sensei · teacher','ගුරුතුමා / ගුරුතුමිය'],
+      ['礼','rei · bow','ආචාරය'],['押忍','osu','ඔස් (කරাতে ආචාරය)'],['型','kata · forms','කටා · සටන් රටාව'],
+      ['組手','kumite · sparring','කුමිතේ · සටන් පුහුණුව'],['突き','tsuki · punch','අතින් පහර'],['蹴り','keri · kick','පයින් පහර'],
+      ['受け','uke · block','අවහිර කිරීම'],['前蹴り','mae-geri · front kick','ඉදිරි පයින් පහර'],['帯','obi · belt','පටිය']
+    ];
+    var index=0,flipped=false;
+    function render(){
+      byId('karate-front').textContent=cards[index][0];
+      byId('karate-back').textContent=cards[index][1]+'\n'+cards[index][2];
+      byId('karate-back').hidden=!flipped;byId('karate-front').hidden=flipped;
+      byId('karate-flip').textContent=flipped?'Show Japanese':'Show meaning';
+      say('karate-count','Card '+(index+1)+' of '+cards.length)
+    }
+    byId('karate-flip').addEventListener('click',function(){flipped=!flipped;render()});
+    byId('karate-prev').addEventListener('click',function(){index=(index+cards.length-1)%cards.length;flipped=false;render()});
+    byId('karate-next').addEventListener('click',function(){index=(index+1)%cards.length;flipped=false;render()});render()
+  })()
+})();
+
+// Search across all browser tools.
+(function(){
+  var input=document.getElementById('tool-search'),cards=Array.prototype.slice.call(document.querySelectorAll('#tool-grid .tool-card')),status=document.getElementById('tool-search-status'),empty=document.getElementById('tool-empty');
+  if(!input||!status||!empty)return;
+  status.textContent=cards.length+' tools available';
+  input.addEventListener('input',function(){
+    var query=input.value.trim().toLowerCase(),visible=0;
+    cards.forEach(function(card){
+      var searchable=(card.dataset.search||card.textContent).toLowerCase(),show=!query||searchable.indexOf(query)!==-1;
+      card.hidden=!show;if(show)visible++;
+    });
+    status.textContent=visible+' of '+cards.length+' tools shown';empty.classList.toggle('visible',visible===0)
+  })
+})();
+
+// QR code creator and PNG download.
+(function(){
+  var input=document.getElementById('qr-tool-text'),box=document.getElementById('tool-qr'),status=document.getElementById('qr-tool-status'),download=document.getElementById('qr-tool-download');
+  document.getElementById('qr-tool-generate').addEventListener('click',function(){
+    var text=input.value.trim();box.innerHTML='';download.hidden=true;
+    if(!text){status.textContent='Enter text or a link first.';return}
+    if(typeof QRCode==='undefined'){status.textContent='QR code library is unavailable. Check your connection and try again.';return}
+    try{
+      new QRCode(box,{text:text,width:180,height:180,colorDark:'#171020',colorLight:'#ffffff'});
+      var source=box.querySelector('canvas'),data='';
+      if(source){
+        var quiet=24,padded=document.createElement('canvas'),context;
+        padded.width=source.width+quiet*2;padded.height=source.height+quiet*2;context=padded.getContext('2d');
+        if(!context)throw new Error('Canvas unavailable');
+        context.fillStyle='#fff';context.fillRect(0,0,padded.width,padded.height);context.drawImage(source,quiet,quiet);
+        data=padded.toDataURL('image/png')
+      }
+      if(data){download.href=data;download.download='qr-code.png';download.hidden=false}
+      status.textContent=data?'QR code ready. Scan it with a phone camera.':'QR code ready, but download is unavailable in this browser.'
+    }catch(err){status.textContent='Could not make that QR code. Try shorter text.'}
+  })
+})();
+
+// Browser text-to-speech.
+(function(){
+  var text=document.getElementById('speech-text'),voiceSelect=document.getElementById('speech-voice'),rate=document.getElementById('speech-rate'),rateValue=document.getElementById('speech-rate-value'),status=document.getElementById('speech-status'),play=document.getElementById('speech-play');
+  if(!('speechSynthesis' in window)||!window.SpeechSynthesisUtterance){status.textContent='Text-to-speech is not supported in this browser.';play.disabled=true;return}
+  var voices=[];
+  function loadVoices(){
+    voices=window.speechSynthesis.getVoices();var chosen=voiceSelect.value;
+    voiceSelect.innerHTML='<option value="">Default voice</option>';
+    voices.forEach(function(voice,index){var option=document.createElement('option');option.value=String(index);option.textContent=voice.name+' ('+voice.lang+')';voiceSelect.appendChild(option)});
+    if(chosen&&voices[Number(chosen)])voiceSelect.value=chosen
+  }
+  loadVoices();
+  if(window.speechSynthesis.addEventListener)window.speechSynthesis.addEventListener('voiceschanged',loadVoices);
+  else window.speechSynthesis.onvoiceschanged=loadVoices;
+  rate.addEventListener('input',function(){rateValue.textContent=Number(rate.value).toFixed(1)+'×'});
+  play.addEventListener('click',function(){
+    var value=text.value.trim();if(!value){status.textContent='Enter some text to read aloud.';return}
+    window.speechSynthesis.cancel();
+    var utterance=new window.SpeechSynthesisUtterance(value),index=Number(voiceSelect.value);
+    if(voiceSelect.value&&voices[index])utterance.voice=voices[index];
+    utterance.rate=Number(rate.value);utterance.onstart=function(){status.textContent='Speaking…'};
+    utterance.onend=function(){status.textContent='Finished.'};
+    utterance.onerror=function(){status.textContent='Speech could not be played. Try another voice.'};
+    window.speechSynthesis.speak(utterance)
+  });
+  document.getElementById('speech-stop').addEventListener('click',function(){window.speechSynthesis.cancel();status.textContent='Speech stopped.'})
+})();
+
+// Unicode-friendly word and reading-time counts.
+(function(){
+  var input=document.getElementById('word-input'),result=document.getElementById('word-result'),segmenter=null;
+  if(typeof Intl!=='undefined'&&typeof Intl.Segmenter==='function')segmenter=new Intl.Segmenter(undefined,{granularity:'word'});
+  input.addEventListener('input',function(){
+    var value=input.value.trim(),words=0,sentences=0;
+    if(value){
+      if(segmenter){for(var segment of segmenter.segment(value))if(segment.isWordLike)words++}
+      else words=(value.match(/[^\s]+/g)||[]).length;
+      sentences=(value.match(/[^.!?。！？]+[.!?。！？]*/g)||[]).filter(function(sentence){return sentence.trim()}).length
+    }
+    result.textContent=words+' words · '+Array.from(input.value).length+' characters · '+sentences+' sentences · '+(words?Math.max(1,Math.ceil(words/200)):0)+' min read'
+  })
+})();
+
+// On-device image compression with a fallback for browsers without createImageBitmap.
+(function(){
+  var input=document.getElementById('image-file'),format=document.getElementById('image-format'),quality=document.getElementById('image-quality'),qualityValue=document.getElementById('image-quality-value'),qualityNote=document.getElementById('image-quality-note'),button=document.getElementById('image-compress'),status=document.getElementById('image-status'),preview=document.getElementById('image-preview'),download=document.getElementById('image-download'),sourceUrl=null,outputUrl=null;
+  function revoke(url){if(url)URL.revokeObjectURL(url)}
+  function sizeLabel(bytes){return bytes<1048576?(bytes/1024).toFixed(1)+' KB':(bytes/1048576).toFixed(2)+' MB'}
+  function loadImage(url){
+    return new Promise(function(resolve,reject){
+      var image=new Image();image.onload=function(){resolve(image)};image.onerror=function(){reject(new Error('Could not read this image.'))};image.src=url
+    })
+  }
+  function canvasBlob(canvas,type,value){
+    return new Promise(function(resolve,reject){
+      function fromDataUrl(){
+        try{
+          var uri=canvas.toDataURL(type,value),binary=atob(uri.split(',')[1]),bytes=new Uint8Array(binary.length);
+          for(var i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+          resolve(new Blob([bytes],{type:uri.slice(5,uri.indexOf(';'))||type}))
+        }catch(error){reject(error)}
+      }
+      if(canvas.toBlob){
+        try{canvas.toBlob(function(blob){if(blob)resolve(blob);else fromDataUrl()},type,value)}
+        catch(error){fromDataUrl()}
+      }else fromDataUrl()
+    })
+  }
+  quality.addEventListener('input',function(){qualityValue.textContent=Math.round(Number(quality.value)*100)+'%'});
+  format.addEventListener('change',function(){
+    var png=format.value==='image/png';quality.disabled=png;
+    qualityNote.textContent=png?'PNG is lossless; the quality slider does not apply.':'Lower quality makes smaller JPEG/WebP files.'
+  });
+  input.addEventListener('change',function(){
+    revoke(sourceUrl);revoke(outputUrl);sourceUrl=null;outputUrl=null;button.disabled=true;preview.hidden=true;preview.removeAttribute('src');download.hidden=true;status.textContent='';
+    var file=input.files&&input.files[0];if(!file)return;
+    if(!file.type.startsWith('image/')){status.textContent='Choose a valid image file.';input.value='';return}
+    if(file.size>20*1024*1024){status.textContent='Choose an image smaller than 20 MB.';input.value='';return}
+    sourceUrl=URL.createObjectURL(file);button.disabled=false;status.textContent='Ready: '+file.name+' ('+sizeLabel(file.size)+').'
+  });
+  button.addEventListener('click',async function(){
+    var file=input.files&&input.files[0];if(!file||!sourceUrl)return;
+    button.disabled=true;input.disabled=true;status.textContent='Compressing on this device…';
+    var bitmap=null;
+    try{
+      var image;
+      if(typeof createImageBitmap==='function'){
+        try{bitmap=await createImageBitmap(file);image=bitmap}
+        catch(error){image=await loadImage(sourceUrl)}
+      }else image=await loadImage(sourceUrl);
+      var sourceWidth=image.width,sourceHeight=image.height,scale=Math.min(1,4096/Math.max(sourceWidth,sourceHeight)),canvas=document.createElement('canvas');
+      canvas.width=Math.max(1,Math.round(sourceWidth*scale));canvas.height=Math.max(1,Math.round(sourceHeight*scale));
+      var context=canvas.getContext('2d');if(!context)throw new Error('Canvas unavailable');
+      if(format.value==='image/jpeg'){context.fillStyle='#fff';context.fillRect(0,0,canvas.width,canvas.height)}
+      context.drawImage(image,0,0,canvas.width,canvas.height);
+      if(bitmap&&bitmap.close)bitmap.close();bitmap=null;
+      var blob=await canvasBlob(canvas,format.value,Number(quality.value));
+      revoke(outputUrl);outputUrl=URL.createObjectURL(blob);preview.src=outputUrl;preview.hidden=false;download.href=outputUrl;
+      var ext=blob.type==='image/png'?'png':blob.type==='image/webp'?'webp':'jpg';
+      download.download='compressed-image.'+ext;download.textContent='Download compressed image ('+sizeLabel(blob.size)+')';download.hidden=false;
+      var resized=scale<1?' The image was resized from '+sourceWidth+'×'+sourceHeight+' to '+canvas.width+'×'+canvas.height+'.':'';
+      var fallback=blob.type!==format.value?' Your browser does not support '+format.value+' export, so the file was saved as '+blob.type+'.':'';
+      if(blob.type==='image/png'&&format.value!=='image/png'){quality.disabled=true;qualityNote.textContent='This browser fell back to PNG; choose JPEG for a smaller file.'}
+      status.textContent='Done: '+sizeLabel(file.size)+' → '+sizeLabel(blob.size)+(blob.size<file.size?' ('+Math.round((1-blob.size/file.size)*100)+'% smaller).':' (the selected format was not smaller).')+resized+fallback
+    }catch(error){status.textContent='Could not compress this image. Try another image or format.'}
+    finally{if(bitmap&&bitmap.close)bitmap.close();input.disabled=false;button.disabled=!(input.files&&input.files.length)}
+  });
+  window.addEventListener('beforeunload',function(){revoke(sourceUrl);revoke(outputUrl)})
+})();
+
+// Guided resume builder; all content stays local.
+(function(){
+  var name=document.getElementById('resume-name'),contact=document.getElementById('resume-contact'),role=document.getElementById('resume-role'),skills=document.getElementById('resume-skills'),education=document.getElementById('resume-education'),preview=document.getElementById('resume-preview'),printButton=document.getElementById('resume-print'),download=document.getElementById('resume-download'),status=document.getElementById('resume-status'),resumeUrl=null;
+  document.getElementById('resume-build').addEventListener('click',function(){
+    if(!name.value.trim()){preview.textContent='Please enter your name first.';printButton.disabled=true;download.hidden=true;status.textContent='';return}
+    var lines=[name.value.trim().toUpperCase(),contact.value.trim(),''];
+    if(role.value.trim())lines.push('TARGET ROLE',role.value.trim(),'');
+    if(skills.value.trim())lines.push('SKILLS',skills.value.trim(),'');
+    if(education.value.trim())lines.push('EDUCATION & EXPERIENCE',education.value.trim(),'');
+    preview.textContent=lines.join('\n');printButton.disabled=false;status.textContent='Resume is ready to download or print.';
+    if(resumeUrl)URL.revokeObjectURL(resumeUrl);
+    resumeUrl=URL.createObjectURL(new Blob([preview.textContent],{type:'text/plain;charset=utf-8'}));
+    download.href=resumeUrl;download.download='resume.txt';download.hidden=false
+  });
+  printButton.addEventListener('click',function(){
+    var printWindow=window.open('','_blank');
+    if(!printWindow){status.textContent='Allow pop-ups to print, or download the .txt file.';return}
+    var safe=preview.textContent.replace(/[&<>"]/g,function(character){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[character]});
+    printWindow.document.open();
+    printWindow.document.write('<!doctype html><html><head><meta charset="utf-8"><title>Resume</title><style>@page{margin:16mm}html,body{margin:0;padding:0;color:#171020;background:#fff}pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:11pt/1.45 Arial,sans-serif;orphans:3;widows:3}</style></head><body><pre>'+safe+'</pre></body></html>');
+    printWindow.document.close();printWindow.onafterprint=function(){printWindow.close()};
+    setTimeout(function(){printWindow.focus();printWindow.print()},250)
+  });
+  window.addEventListener('beforeunload',function(){if(resumeUrl)URL.revokeObjectURL(resumeUrl)})
+})();
+
+// Load FFmpeg only after the visitor requests a local video-to-audio conversion.
+(function(){
+  var input=document.getElementById('video-file'),video=document.getElementById('video-preview'),button=document.getElementById('video-extract'),stopButton=document.getElementById('video-stop'),status=document.getElementById('video-status'),download=document.getElementById('video-download'),progress=document.getElementById('video-progress'),progressText=document.getElementById('video-progress-text'),sourceUrl=null,resultUrl=null,ffmpeg=null,loadPromise=null,assetUrls=[],busy=false,cancelled=false,durationSeconds=0;
+  var packageBase='https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.10/dist',coreBase='https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/esm';
+  function revoke(url){if(url)URL.revokeObjectURL(url)}
+  function setProgress(value,label){
+    progress.hidden=false;progressText.hidden=false;
+    if(value===null){progress.removeAttribute('value');progressText.textContent=label;return}
+    var percent=Math.max(0,Math.min(100,Math.round(value)));progress.value=percent;progressText.textContent=label||('Converting… '+percent+'%')
+  }
+  function setBusy(value){busy=value;button.disabled=value||!input.files||!input.files.length;stopButton.disabled=!value;input.disabled=value}
+  function loadScript(url){
+    return new Promise(function(resolve,reject){
+      if(window.FFmpegWASM&&window.FFmpegWASM.FFmpeg){resolve();return}
+      var script=document.createElement('script');script.src=url;
+      script.onload=resolve;script.onerror=function(){script.remove();reject(new Error('Could not download the FFmpeg loader.'))};
+      document.head.appendChild(script)
+    })
+  }
+  async function fetchText(url){var response=await fetch(url);if(!response.ok)throw new Error('Could not download an FFmpeg component.');return response.text()}
+  async function fetchBlobUrl(url,mime){
+    var response=await fetch(url);if(!response.ok)throw new Error('Could not download an FFmpeg component.');
+    var blob=URL.createObjectURL(new Blob([await response.arrayBuffer()],{type:mime}));assetUrls.push(blob);return blob
+  }
+  async function loadEngine(){
+    if(ffmpeg&&ffmpeg.loaded)return ffmpeg;
+    if(loadPromise)return loadPromise;
+    loadPromise=(async function(){
+      setProgress(null,'Loading FFmpeg locally. First use downloads about 30 MB; use a stable connection.');
+      await loadScript(packageBase+'/umd/ffmpeg.js');
+      var moduleBase=packageBase+'/esm';
+      var parts=await Promise.all([
+        fetchText(moduleBase+'/worker.js'),fetchText(moduleBase+'/const.js'),fetchText(moduleBase+'/errors.js'),
+        fetchBlobUrl(coreBase+'/ffmpeg-core.js','text/javascript')
+      ]);
+      var constUrl=URL.createObjectURL(new Blob([parts[1]],{type:'text/javascript'})),errorsUrl=URL.createObjectURL(new Blob([parts[2]],{type:'text/javascript'}));
+      assetUrls.push(constUrl,errorsUrl);
+      var workerSource=parts[0].replace('from "./const.js"','from "'+constUrl+'"').replace('from "./errors.js"','from "'+errorsUrl+'"');
+      var workerUrl=URL.createObjectURL(new Blob([workerSource],{type:'text/javascript'}));assetUrls.push(workerUrl);
+      ffmpeg=new window.FFmpegWASM.FFmpeg();
+      ffmpeg.on('log',function(event){
+        var message=event.message||'',durationMatch=message.match(/Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)/),timeMatch=message.match(/time=(\d+):(\d+):(\d+(?:\.\d+)?)/),microMatch=message.match(/out_time_ms=(\d+)/);
+        if(durationMatch)durationSeconds=Number(durationMatch[1])*3600+Number(durationMatch[2])*60+Number(durationMatch[3]);
+        if((timeMatch||microMatch)&&durationSeconds>0){
+          var seconds=microMatch?Number(microMatch[1])/1000000:Number(timeMatch[1])*3600+Number(timeMatch[2])*60+Number(timeMatch[3]);
+          setProgress(seconds/durationSeconds*100,'Converting locally… '+Math.min(100,Math.round(seconds/durationSeconds*100))+'%')
+        }
+      });
+      await ffmpeg.load({coreURL:parts[3],wasmURL:coreBase+'/ffmpeg-core.wasm',classWorkerURL:workerUrl});
+      return ffmpeg
+    })();
+    try{return await loadPromise}finally{loadPromise=null}
+  }
+  input.addEventListener('change',function(){
+    revoke(sourceUrl);revoke(resultUrl);sourceUrl=null;resultUrl=null;download.hidden=true;progress.hidden=true;progressText.hidden=true;button.disabled=true;video.hidden=true;status.textContent='';durationSeconds=0;
+    var file=input.files&&input.files[0];if(!file)return;
+    if(!file.type.startsWith('video/')&&!/\.(mp4|mov|m4v|mkv|webm|avi|3gp|mpeg|mpg)$/i.test(file.name)){status.textContent='Choose a supported video file.';input.value='';return}
+    if(file.size>100*1024*1024){status.textContent='Choose a video smaller than 100 MB to limit memory use on phones.';input.value='';return}
+    sourceUrl=URL.createObjectURL(file);video.src=sourceUrl;video.hidden=false;button.disabled=false;
+    status.textContent='Ready. Conversion runs locally; allow the first-use FFmpeg download to finish.';
+    video.onloadedmetadata=function(){if(Number.isFinite(video.duration))durationSeconds=video.duration}
+  });
+  button.addEventListener('click',async function(){
+    var file=input.files&&input.files[0];if(!file||busy)return;
+    if(typeof WebAssembly==='undefined'||typeof Worker==='undefined'){status.textContent='This browser does not support the local conversion engine.';return}
+    cancelled=false;durationSeconds=Number.isFinite(video.duration)?video.duration:0;revoke(resultUrl);resultUrl=null;download.hidden=true;setBusy(true);
+    status.textContent='Preparing local conversion…';setProgress(null,'Starting FFmpeg. No upload is made.');
+    var engine=null,createdInputDir=false,wasMounted=false,hasOutput=false,outputData=null,cleanupFailed=false;
+    try{
+      engine=await loadEngine();if(cancelled)return;
+      await engine.createDir('/input');createdInputDir=true;
+      await engine.mount('WORKERFS',{files:[file]},'/input');wasMounted=true;
+      setProgress(0,'Converting audio locally…');
+      var exitCode=await engine.exec(['-hide_banner','-y','-i','/input/'+file.name,'-map','0:a:0','-vn','-c:a','aac','-b:a','128k','-movflags','+faststart','-progress','pipe:1','-f','ipod','output.m4a']);
+      if(cancelled)return;
+      if(exitCode!==0)throw new Error('FFmpeg could not convert this video. Check that it contains audio.');
+      outputData=await engine.readFile('output.m4a');hasOutput=true
+    }catch(error){if(!cancelled)status.textContent='Conversion failed: '+(error&&error.message?error.message:'Unsupported video or audio format.')}
+    finally{
+      if(engine&&engine.loaded&&!cancelled){
+        try{if(wasMounted)await engine.unmount('/input');if(createdInputDir)await engine.deleteDir('/input');if(hasOutput)await engine.deleteFile('output.m4a')}
+        catch(error){cleanupFailed=true}
+      }
+      if(!cancelled&&outputData){
+        var blob=new Blob([outputData],{type:'audio/mp4'});resultUrl=URL.createObjectURL(blob);
+        var basename=file.name.replace(/\.[^.]+$/,'').replace(/[\\/]/g,'_').slice(0,80)||'video';
+        download.href=resultUrl;download.download=basename+'-audio.m4a';download.textContent='Download audio-only M4A ('+(blob.size/1048576).toFixed(2)+' MB)';download.hidden=false;
+        status.textContent=cleanupFailed?'Conversion finished, but temporary memory could not be fully cleared. Reload before another large conversion.':'Finished. The M4A audio file was created on this device.';setProgress(100,'Complete')
+      }else if(cancelled){status.textContent='Conversion stopped.';progress.hidden=true;progressText.hidden=true}
+      setBusy(false)
+    }
+  });
+  stopButton.addEventListener('click',function(){
+    if(!busy)return;cancelled=true;status.textContent='Stopping conversion…';
+    if(ffmpeg){ffmpeg.terminate();ffmpeg=null}
+  });
+  window.addEventListener('beforeunload',function(){revoke(sourceUrl);revoke(resultUrl);assetUrls.forEach(revoke);if(ffmpeg)ffmpeg.terminate()})
 })();
 </script>
 </body>
